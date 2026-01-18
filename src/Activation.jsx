@@ -36,7 +36,7 @@ const Activation = () => {
     
     setIsLoading(true);
     try {
-      const response = await fetch(' https://maths-app-backend.onrender.com/api/auth/verify-email', {
+      const response = await fetch('https://maths-app-backend.onrender.com/api/auth/verify-email', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email, code: fullCode }),
@@ -65,7 +65,7 @@ const Activation = () => {
     
     setIsLoading(true);
     try {
-      const response = await fetch(' https://maths-app-backend.onrender.com/api/auth/resend-code', {
+      const response = await fetch('https://maths-app-backend.onrender.com/api/auth/resend-code', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email }),
